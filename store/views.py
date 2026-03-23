@@ -97,20 +97,3 @@ def filtered(request):
     }
 
     return render(request, "product.html", context)
-# def filtered(request):
-#     search=request.GET.get("serach")
-#     filtercategory=request.GET.get("categories")
-#     minprice=request.GET.get("minprice")
-#     maxprice=request.GET.get("maxprice")
-#     products = product.objects.all()
-#     if search:
-#         products= product.objects.filter(name__id=search)
-#     if filtercategory:
-#         products = product.objects.filter(categorry__categorry=filtercategory)
-#     if minprice:
-#         products = product.objects.filter(price__gt=minprice)
-#     if maxprice:
-#         products =product.objects.filter(price__lt=maxprice)
-#     categories= category.objects.all()
-    
-#     context={"products":products,"categories":categories}
